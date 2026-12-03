@@ -2,28 +2,28 @@
 class Skigard < Formula
   desc "A safer way to manage agent skills"
   homepage "https://github.com/ambierhq/skigard"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ambierhq/skigard/releases/download/v0.7.0/skigard_0.7.0_darwin_arm64.tar.gz"
-      sha256 "f4c97ba621e76a7d84f257d97412565b97892a456a64948e11c6380b62495beb"
+      url "https://github.com/ambierhq/skigard/releases/download/v0.8.0/skigard_0.8.0_darwin_arm64.tar.gz"
+      sha256 "80a3eeb14f2fa7dd3e10ce716417f3b6fa9f8155c483241042574a479a3c6180"
     end
     on_intel do
-      url "https://github.com/ambierhq/skigard/releases/download/v0.7.0/skigard_0.7.0_darwin_amd64.tar.gz"
-      sha256 "8158c2e50182fdb2107bc25d8669366942d23ccc597237bd763e5fa387661154"
+      url "https://github.com/ambierhq/skigard/releases/download/v0.8.0/skigard_0.8.0_darwin_amd64.tar.gz"
+      sha256 "d80f0f73cdd7fbde64eb2c30bf0cc0d38ce81e0f4e779114525c3a50cc4883b3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ambierhq/skigard/releases/download/v0.7.0/skigard_0.7.0_linux_arm64.tar.gz"
-      sha256 "be2f85c9fe781c4ef436ea889920d3e4ea45a5d267cda6c9cf224426d1c8ad94"
+      url "https://github.com/ambierhq/skigard/releases/download/v0.8.0/skigard_0.8.0_linux_arm64.tar.gz"
+      sha256 "08663106fac7af5879286bf3c82886d0f07c878a4680675adf67cb2944758cc0"
     end
     on_intel do
-      url "https://github.com/ambierhq/skigard/releases/download/v0.7.0/skigard_0.7.0_linux_amd64.tar.gz"
-      sha256 "ee179d2e03000dfbf4cf127e971fb154bb2ac4672ba8af722ba4a1c2e79b1494"
+      url "https://github.com/ambierhq/skigard/releases/download/v0.8.0/skigard_0.8.0_linux_amd64.tar.gz"
+      sha256 "d017da5468abce6acc849607090f9a993c067ac4292f6ef475e9f5fada17a3e2"
     end
   end
 
